@@ -7,11 +7,11 @@ This page holds the downloads only.
 
 ## [Download the latest version](https://github.com/Thush099/lattice-windows/releases/latest)
 
-- **Lattice-Setup-2.0.0.exe** installs the app.
-- **Lattice-Windows-2.0.0.zip** needs no installing: unzip it and start `Lattice.exe`.
+- **Lattice-Setup-2.1.0.exe** installs the app.
+- **Lattice-Windows-2.1.0.zip** needs no installing: unzip it and start `Lattice.exe`.
 
-You need a 64-bit Windows 10 or 11 PC. Coming from 1.0? Install over it: your
-library, notes and history are kept.
+You need a 64-bit Windows 10 or 11 PC. Coming from an older version? Close
+Lattice and install over it: your library, notes and history are kept.
 
 ## Good to know
 
@@ -22,7 +22,9 @@ library, notes and history are kept.
   Prime Video open in your browser.
 - Signing in to Google may not work inside the app.
 - Saving for offline needs yt-dlp, which you install once in a terminal with
-  `winget install yt-dlp.yt-dlp`. Only save what you have the right to keep.
+  `winget install yt-dlp.yt-dlp`. If Lattice says ffmpeg is missing, also run
+  `winget install Gyan.FFmpeg`. Only save what you have the right to keep.
+- YouTube sometimes refuses downloads and VLC for a while. Try again later.
 - Your library, notes and history stay on your PC in `%APPDATA%\Lattice`.
 
 Lattice is not affiliated with YouTube, SoundCloud, Netflix or Prime Video.
